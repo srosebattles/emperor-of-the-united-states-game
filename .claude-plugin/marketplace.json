@@ -1,6 +1,6 @@
 {
   "name": "emperor-of-the-united-states-game",
-  "description": "The Emperor of the United States, a gently comic San Francisco text adventure for Claude",
+  "description": "The Emperor of the United States, a gently comic San Francisco text adventure game for Claude",
   "owner": {
     "name": "Sarah Rose Battles",
     "url": "https://github.com/srosebattles"
@@ -9,7 +9,7 @@
     {
       "name": "emperor-of-the-united-states",
       "source": "./",
-      "description": "A text adventure in which you are the heir of Emperor Norton I"
+      "description": "A text adventure game in which you are the heir of Emperor Norton I"
     }
   ]
 }
