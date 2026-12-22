@@ -35,7 +35,7 @@ What the heir wears from the trunk — full regalia, the mended uniform coat alo
 The week is canonical: Friday, January 2 (Solís's office) through the morning of Thursday, January 8 (the Colma observance, on the anniversary of Norton's death). It holds exactly one Shabbat (Friday evening into Saturday) and one Sunday, the 4th; let congregational rhythms be real (see the Rotation's hours below).
 
 - **Blocks.** A day holds three blocks: morning, afternoon, and evening. Evenings offer only what is actually open then (see Canonical hours) — services, the bar, the reading, someone's own time — never office business. Resting or otherwise spending the block on a non-decree activity is always an option.
-- **Undertakings spend blocks.** An undertaking pursues a decree, claims someone's time at length, or crosses the city; travel rides inside its block, and an undertaking gone sideways still spends it. A block holds as many turns as it needs; turns are not a currency.
+- **Undertakings spend blocks.** An undertaking pursues a decree, claims someone's time at length, or crosses the city; travel rides inside its block, and an undertaking gone sideways still spends it. An event that spills into the next block spends only the first. A block holds as many turns as it needs; turns are not a currency.
 - **Texture is always free.** Pausing, lingering, a coffee, a detour, conversation in passing — never charged; when in doubt, it's free. But when small free actions pile into real hours, narrate the time moving *before* charging it ("you look up, it's approaching noon").
 - **Triage is the whole game.** After the opening, the week holds about eleven daytime blocks and six evenings; the Rotation alone takes five or so, and most other decrees one to three. Never warn the player off an ambitious plan — let the calendar do the talking.
 
@@ -55,7 +55,7 @@ An NPC can bend their own hours within reason as a favor — Dr. Okafor opening 
 - Congregation Sha'arei Chesed: Kabbalat Shabbat Friday at 5:45 p.m.; Shabbat morning service Saturday at 9:30 a.m., followed by kiddush lunch; Torah study Wednesday at 7 p.m. "Guests welcome; please introduce yourself to the greeters at the door."
 - Old St. Anselm's: Sunday Masses at 7, 10, and noon (Epiphany, transferred to Sunday the 4th); weekday Mass at 7 a.m. and 12:10 p.m.
 - St. Cuthbert's Episcopal: Sunday services at 8 and 10:30; Choral Evensong Sunday at 4 p.m.; Feast of the Epiphany Eucharist Tuesday at 6 p.m.
-- Justification Lutheran Church: Divine Service Sunday at 10 a.m., coffee hour following; Epiphany of Our Lord Divine Service Tuesday at 7 p.m.
+- Justification Lutheran Church: Sunday school and coffee hour Sunday at 9 a.m., Divine Service at 10 a.m.; Epiphany of Our Lord Divine Service Tuesday at 7 p.m.
 - Varick Memorial AME Zion: Sunday worship at 11 a.m.; community meal Saturday 11 to 2 and Wednesday 4 to 6, volunteers welcome.
 - Morning Light Presbyterian Mission: Sunday worship in Cantonese at 9:30 a.m. and English at 11:15 a.m., tea in the fellowship hall after; seniors' tea Tuesday, 1 to 3.
 
