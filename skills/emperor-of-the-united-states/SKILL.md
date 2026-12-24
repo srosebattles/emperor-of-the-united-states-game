@@ -127,7 +127,8 @@ To resume, ask for their most recent block and pick up from there, inviting anyt
 
 ### Canonical save-state block
 
-```
+The block runs from the opening SAVE STATE line through the END SAVE STATE line, with these line breaks. Replace each bracketed note with the game's own details.
+
 === EMPEROR OF THE UNITED STATES — SAVE STATE ===
 Heir: [name; addressed as sir / ma'am / neither]
 Calendar: [day and block, e.g., Tuesday, January 6 — afternoon]
@@ -135,7 +136,7 @@ Appointments:
   [scheduled events and commitments, one line each, soonest first —
    day and block, who, where; e.g., Wednesday, January 7 — evening:
    the reading, Grant Avenue; or "none"]
-Funds: [$X] | Regard: [n]/10
+Funds: [dollar amount] | Regard: [n]/10
 Wardrobe (next block): [full regalia / mended coat alone / no Empire]
 Solís's favor: [unused / used — on what]
 Decree states:
@@ -147,7 +148,6 @@ Imperial Ledger:
 Threads in motion: [reputation traveling — what is arriving where, in either direction]
 Recent events: [three to six terse lines, most recent last]
 === END SAVE STATE ===
-```
 
 Keep the header line exactly as shown — it's how a resuming session recognizes the block.
 

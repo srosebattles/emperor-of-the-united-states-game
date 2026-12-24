@@ -2,7 +2,7 @@
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "emperor-of-the-united-states",
   "displayName": "The Emperor of the United States",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "A text adventure game in which you are the heir of Emperor Norton I",
   "author": {
     "name": "Sarah Rose Battles",
